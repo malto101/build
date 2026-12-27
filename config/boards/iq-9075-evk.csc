@@ -14,6 +14,6 @@ declare -g IMAGE_PARTITION_TABLE="gpt"
 # grub-ufs exports <image>.efi.img / <image>.rootfs.img for the "efi" (512 MiB)
 # and "rootfs" partitions of UFS LUN0, with 4096-byte sectors and ext4 blocks.
 declare -g UEFISIZE=512
-declare -g BOOT_FDT_FILE="qcom/lemans-evk.dtb"
+declare -g BOOT_FDT_FILE="qcom/lemans-evk-el2.dtb"
 declare -g GRUB_CMDLINE_LINUX_DEFAULT="rootwait"
 enable_extension "grub-ufs"
